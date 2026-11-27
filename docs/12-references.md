@@ -23,10 +23,7 @@ https://code.visualstudio.com/docs
 [7] Git Installation
 https://git-scm.com/downloads
 
-[8] Tailscale Documentation
-https://tailscale.com/docs
-
-[9] Troubleshoot SQL Server errors related to system disk sector size greater than 4 KB
+[8] Troubleshoot SQL Server errors related to system disk sector size greater than 4 KB
 https://learn.microsoft.com/en-us/troubleshoot/sql/database-engine/database-file-operations/troubleshoot-os-4kb-disk-sector-size
 
 [← Trang bắt đầu](../README.md)

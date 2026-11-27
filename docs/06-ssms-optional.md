@@ -13,7 +13,6 @@ SSMS là công cụ đồ họa của Microsoft hỗ trợ quản lý cơ sở d
 | Tiêu chí | VS Code + MSSQL | SSMS |
 | --- | --- | --- |
 | Windows | Có | Có |
-| macOS | Có | Không hỗ trợ trực tiếp |
 | Soạn thảo SQL | Có | Có |
 | Thực thi truy vấn | Có | Có |
 | Tích hợp Git | Thuận tiện | Không phải thế mạnh chính |
@@ -22,7 +21,7 @@ SSMS là công cụ đồ họa của Microsoft hỗ trợ quản lý cơ sở d
 
 ## 16. Cài đặt SSMS
 
-Truy cập https://learn.microsoft.com/en-us/ssms/install/install. Tải và cài SSMS theo hướng dẫn [5]. Khi mở SSMS, kết nối SQL Server cá nhân bằng localhost hoặc localhost\SQL2022 (named instance ví dụ), Windows Authentication, Encryption = Mandatory. Giữ Trust server certificate = False nếu chứng chỉ hợp lệ; chỉ bật trên SQL Server cá nhân có chứng chỉ tự ký/chưa được tin cậy khi cần. Tùy chọn này bỏ qua xác thực chứng chỉ máy chủ; không tự áp dụng cho máy chủ dùng chung.
+Truy cập https://learn.microsoft.com/en-us/ssms/install/install. Tải và cài SSMS theo hướng dẫn [5]. Khi mở SSMS, kết nối SQL Server cá nhân bằng localhost hoặc localhost\SQL2022 (named instance ví dụ), Windows Authentication, Encryption = Mandatory. Giữ Trust server certificate = False nếu chứng chỉ hợp lệ; chỉ bật trên SQL Server cá nhân có chứng chỉ tự ký/chưa được tin cậy khi cần. Tùy chọn này bỏ qua xác thực chứng chỉ máy chủ.
 
 Lưu ý. SSMS không phải Database Engine. Cài SSMS không đồng nghĩa đã cài SQL Server.
 

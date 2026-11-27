@@ -105,7 +105,7 @@ Giữ Automatic nếu muốn dịch vụ tự khởi động cùng Windows. Máy
 
 *Hình 10. Ví dụ cấu hình Mixed Mode (tùy chọn). Hình tái dựng, không phải ảnh chụp màn hình thật.*
 
-Bước 1. Chọn Windows Authentication Mode cho thực hành local. Chỉ chọn Mixed Mode nếu cần SQL Login theo yêu cầu giảng viên.
+Bước 1. Chọn **Windows Authentication Mode** cho Lab00.
 
 Bước 2. Nếu chọn Mixed Mode, đặt mật khẩu mạnh cho tài khoản sa và xác nhận. Nếu chọn Windows Authentication, bỏ qua bước này.
 
@@ -185,6 +185,6 @@ Test-NetConnection -ComputerName localhost -Port 1433
 TcpTestSucceeded : True
 ```
 
-SQL Server cần kích hoạt giao thức phù hợp khi kết nối từ máy khác. Cổng TCP có thể khác theo instance. Không tắt Windows Firewall hoặc mở 1433 ra Internet chỉ để thực hành local. Nếu chỉ làm local, không bắt buộc bật TCP/IP; có thể kết nối bằng giao thức local khác.
+Cổng TCP có thể khác theo instance. Nếu đã kết nối được trên máy thực hành, giữ nguyên cấu hình TCP/IP và Windows Firewall.
 
 [← Trang bắt đầu](../README.md)

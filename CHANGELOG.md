@@ -1,13 +1,18 @@
 # Changelog
 
+## 1.3 – Thực hành trên Windows x64
+
+- Hướng dẫn cài đặt và kiểm tra trên cùng một máy Windows x64, kết nối qua localhost.
+- Cập nhật yêu cầu thiết bị, xử lý lỗi và checklist theo lộ trình này.
+
 ## 1.2 – Lab00 trên GitHub
 
 - Thêm đường dẫn bộ cài Developer 2022 do Microsoft lưu trữ và hướng dẫn tải file SQL từ repo.
 - Thêm liên kết thẳng đến từng bước kết nối, làm rõ cách thay địa chỉ và cổng trong các lệnh mẫu.
 
 - Thu hẹp Lab00 thành cài đặt, kết nối và kiểm tra đọc.
-- Tách lộ trình Windows local/remote và macOS remote; SSMS và TCP/IP local tùy chọn.
+- Đưa SSMS và cấu hình TCP/IP vào phần tùy chọn.
 - Giữ hình minh họa liên quan; làm rõ named instance, chứng chỉ, chẩn đoán lỗi sector.
 - Chuẩn hóa script kiểm tra; bỏ thực nghiệm ghi dữ liệu, câu hỏi lý thuyết và yêu cầu EventPass.
 - Giảm checklist còn 6 mục, minh chứng tùy yêu cầu.
-- Chưa kiểm thử cài đặt, script và máy chủ trong lần biên tập này.
+- Ghi nhận các bước cài đặt và chạy script cần kiểm thử trên máy thực hành.

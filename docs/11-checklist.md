@@ -13,8 +13,7 @@ Không yêu cầu nộp bài tính điểm. Nếu được yêu cầu minh chứ
 
 ## 29. Checklist kiểm tra môi trường
 
-Hệ điều hành:  □ Windows    □ macOS
-Phương án:  □ SQL Server cá nhân    □ Máy chủ từ xa
+Thực hiện checklist trên máy Windows x64 dùng để cài và chạy SQL Server.
 
 - [ ] 01. Đã cài Visual Studio Code
 
@@ -22,13 +21,13 @@ Phương án:  □ SQL Server cá nhân    □ Máy chủ từ xa
 
 - [ ] 03. Đã cài Git và chạy git --version
 
-- [ ] 04. Đã có SQL Server 2022 cá nhân hoặc được cấp quyền máy chủ
+- [ ] 04. Dịch vụ SQL Server 2022 đang chạy trên máy thực hành
 
-- [ ] 05. Đã kết nối SQL Server thành công từ VS Code
+- [ ] 05. Đã kết nối SQL Server trên cùng máy từ VS Code
 
 - [ ] 06. Đã chạy thành công environment_check.sql
 
-Hoàn thành: …… / 6.  □ ENVIRONMENT READY   □ CẦN HỖ TRỢ   □ CHỜ CẤP QUYỀN
+Hoàn thành: …… / 6.  □ ENVIRONMENT READY   □ CẦN HỖ TRỢ
 ENVIRONMENT READY chỉ xác nhận môi trường Lab00, không xác nhận đã khởi tạo EventPass hay hoàn thành Lab01.
 
 [← Trang bắt đầu](../README.md)

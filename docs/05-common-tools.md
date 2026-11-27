@@ -1,6 +1,6 @@
 [← Trang bắt đầu](../README.md)
 
-# Phần V. Cài đặt công cụ chung cho Windows và macOS
+# Phần V. Cài công cụ trên máy Windows thực hành
 
 ## 12. Cài đặt Visual Studio Code
 
@@ -16,26 +16,13 @@ Truy cập https://code.visualstudio.com/download. Xem thêm [6].
 
 Mở file .exe, đồng ý điều khoản và làm theo trình cài đặt. Tại Select Additional Tasks, khuyến nghị chọn Add to PATH, Register Code as an editor for supported file types, Add Open with Code action to Windows Explorer. Sau đó mở VS Code.
 
-### 12.3. Cài đặt trên macOS
-
-Bước 1. Giải nén file nếu cần.
-
-Bước 2. Di chuyển Visual Studio Code vào Applications.
-
-Bước 3. Mở Visual Studio Code từ Applications.
-
-VS Code có bản native cho Apple Silicon, không cần Rosetta khi dùng đúng phiên bản.
-
 ## 13. Cài đặt MSSQL Extension
 
 SQL Server (mssql) – Microsoft. Extension ID: ms-mssql.mssql. Đây là công cụ kết nối, truy vấn và làm việc với SQL Server trong VS Code. Link: https://marketplace.visualstudio.com/items?itemName=ms-mssql.mssql
 
 ### 13.1. Mở Extensions
 
-| Hệ điều hành | Phím tắt |
-| --- | --- |
-| Windows | Ctrl + Shift + X |
-| macOS | Cmd + Shift + X |
+Nhấn **Ctrl + Shift + X** trong VS Code.
 
 ### 13.2. Tìm và cài đặt Extension
 
@@ -47,7 +34,7 @@ Chọn Install và đợi extension tải thành phần phụ thuộc. Biểu t�
 
 ### 13.3. Kiểm tra cài đặt
 
-Mở Command Palette bằng Ctrl + Shift + P (Windows) hoặc Cmd + Shift + P (macOS). Nhập:
+Mở Command Palette bằng Ctrl + Shift + P. Nhập:
 
 ```text
 MS SQL: Connect
@@ -67,18 +54,7 @@ Truy cập https://git-scm.com/downloads/win, tải đúng kiến trúc, dùng l
 git --version
 ```
 
-### 14.2. Trên macOS
-
-Mở Terminal và kiểm tra. Nếu chưa có Git, cài Xcode Command Line Tools, không cần toàn bộ Xcode:
-
-```bash
-git --version
-xcode-select --install
-```
-
-Đợi hộp thoại cài đặt hoàn tất, mở lại Terminal và chạy `git --version`.
-
-### 14.3. Cấu hình thông tin người dùng cho các lab sau (tùy chọn trong Lab00)
+### 14.2. Cấu hình thông tin người dùng cho các lab sau (tùy chọn trong Lab00)
 
 ```bash
 git config --global user.name "Ho va ten sinh vien"
