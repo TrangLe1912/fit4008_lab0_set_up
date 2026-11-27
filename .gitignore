@@ -1,0 +1,6 @@
+evidence/
+*.log
+.env
+.env.*
+.vscode/
+.DS_Store
