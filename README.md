@@ -15,8 +15,6 @@ Lab00 thực hiện trên **một máy Windows x64 (Intel hoặc AMD)**. Cài SQ
 3. [Cài VS Code, MSSQL Extension và Git](docs/05-common-tools.md).
 4. [Kết nối SQL Server từ VS Code](docs/07-connection.md).
 
-Nếu bạn dùng **macOS, Windows ARM**, hoặc máy thiếu tài nguyên hay quyền cài đặt, hãy dùng một máy Windows x64 tương thích mà bạn được phép sử dụng và cài phần mềm. Thực hiện toàn bộ Lab00 trên máy đó. Nếu chưa thu xếp được máy, báo giảng viên trạng thái **CẦN HỖ TRỢ**.
-
 [SSMS](docs/06-ssms-optional.md) là công cụ tùy chọn. Chỉ cấu hình TCP/IP nếu cần để kết nối trên chính máy thực hành.
 
 ## Kiểm tra hoàn thành
