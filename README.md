@@ -24,7 +24,7 @@ Lab00 thực hiện trên **một máy Windows x64 (Intel hoặc AMD)**. Cài SQ
 3. Chạy `git --version`.
 4. Tự kiểm tra [checklist](templates/student_checklist.md). Nếu gặp lỗi, xem [xử lý lỗi](docs/10-troubleshooting.md) và báo CẦN HỖ TRỢ.
 
-[Script PowerShell](scripts/check_windows.ps1) hỗ trợ kiểm tra Git và dịch vụ SQL Server trên máy thực hành.
+[Script PowerShell](scripts/check_windows.ps1) hỗ trợ kiểm tra Git và dịch vụ SQL Server trên máy thực hành. Xem [cách chạy và xử lý ExecutionPolicy](docs/09-environment-check.md#kiểm-tra-hỗ-trợ-bằng-powershell-tùy-chọn). Script chỉ kiểm tra cổng TCP khi bạn truyền `-Port`; cổng 1433 không phải điều kiện bắt buộc để hoàn thành Lab00.
 
 [Minh chứng khi được yêu cầu](docs/11-checklist.md) · [Tài liệu tham khảo](docs/12-references.md) · [Lịch sử thay đổi](CHANGELOG.md)
 

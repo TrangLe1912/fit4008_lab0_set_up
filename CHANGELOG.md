@@ -1,5 +1,11 @@
 # Changelog
 
+## Cập nhật 01/12/2026 – Kiểm tra môi trường Windows
+
+- Thêm cách chạy script PowerShell cho một lần kiểm tra khi bị ExecutionPolicy chặn, cùng phương án chạy trực tiếp các lệnh kiểm tra.
+- Script thông báo khi bỏ qua kiểm tra TCP; làm rõ chỉ kiểm tra cổng khi truyền `-Port` và không dùng cổng 1433 làm tiêu chí hoàn thành Lab00.
+- Bổ sung xử lý lỗi ExecutionPolicy và kiểm tra cổng của named instance.
+
 ## 1.3 – Thực hành trên Windows x64
 
 - Hướng dẫn cài đặt và kiểm tra trên cùng một máy Windows x64, kết nối qua localhost.

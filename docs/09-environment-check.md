@@ -35,4 +35,29 @@ Ba truy vấn chỉ đọc thông tin, không tạo database, bảng hoặc thay
 
 Đạt khi cả ba truy vấn chạy không lỗi, ConnectionTest = 1 và kết quả phiên bản, máy chủ, database được hiển thị. Nếu phiên bản khác SQL Server 2022 hoặc kết nối chưa thành công, ghi trạng thái CẦN HỖ TRỢ.
 
+## Kiểm tra hỗ trợ bằng PowerShell (tùy chọn)
+
+Script chỉ đọc thông tin Git, dịch vụ SQL Server và cổng TCP khi được yêu cầu. Mở PowerShell tại **thư mục gốc của repo Lab00** (thư mục chứa `README.md`, `scripts/` và `docs/`).
+
+Nếu chạy file `.ps1` báo "running scripts is disabled" hoặc bị ExecutionPolicy chặn, dùng lệnh sau với script đã tải từ repo học phần:
+
+```powershell
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\scripts\check_windows.ps1
+```
+
+`-ExecutionPolicy Bypass` trong lệnh này chỉ áp dụng cho tiến trình PowerShell vừa mở, không đổi chính sách lâu dài của máy và không cần mở PowerShell bằng quyền quản trị. Nếu máy được quản lý bằng Group Policy và vẫn chặn script, chạy trực tiếp hai lệnh kiểm tra sau rồi báo giảng viên:
+
+```powershell
+git --version
+Get-Service -Name 'MSSQL*' -ErrorAction SilentlyContinue | Select-Object Name,Status
+```
+
+Mặc định, script hiển thị thông báo **đã bỏ qua kiểm tra TCP**. Chỉ khi cần chẩn đoán kết nối TCP và đã biết cổng của instance, thêm `-Port` (thay `1433` bằng cổng thực tế):
+
+```powershell
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\scripts\check_windows.ps1 -Port 1433
+```
+
+Named instance như `localhost\SQLEXPRESS` hoặc `localhost\SQL2022` có thể dùng cổng động; kết nối local cũng có thể dùng giao thức khác TCP. Vì vậy, `TcpTestSucceeded = False` trên cổng 1433 **không tự động có nghĩa Lab00 chưa đạt**. Đối chiếu kết nối VS Code và ba truy vấn ở trên; chỉ chẩn đoán cổng nếu đang cần kết nối qua TCP. Không đổi cổng chỉ để có kết quả True nếu đã kết nối local thành công.
+
 [← Trang bắt đầu](../README.md)
